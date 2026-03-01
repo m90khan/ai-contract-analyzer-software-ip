@@ -1,0 +1,34 @@
+DOMAIN: software_ip
+JURISDICTION: USA (widely used internationally)
+TYPE: open_source_license
+LICENSE_NAME: MIT License
+LICENSE_CATEGORY: Permissive
+OSI_APPROVED: Yes
+COPYLEFT: No
+PATENT_GRANT: No explicit patent grant
+ATTRIBUTION_REQUIRED: Yes
+SOURCE_DISCLOSURE_REQUIRED: No
+COMMERCIAL_USE_ALLOWED: Yes
+MODIFICATION_ALLOWED: Yes
+DISTRIBUTION_ALLOWED: Yes
+LIABILITY_LIMITATION: Yes
+WARRANTY_DISCLAIMER: Yes
+LEGAL_WEIGHT: Contractual License Agreement
+RAG_PRIORITY: High
+PRIMARY_TOPICS: permissive licensing, attribution, liability limitation
+INTENDED_USE: Software redistribution and compliance analysis
+LAST_RETRIEVED: 2026-02-28
+
+
+The MIT License
+Version N/A
+SPDX short identifier: MIT
+
+Open Source Initiative Approved License
+Copyright <YEAR> <COPYRIGHT HOLDER>
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.

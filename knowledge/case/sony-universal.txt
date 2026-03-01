@@ -1,0 +1,27 @@
+title: "Sony Corp. of America v. Universal City Studios, Inc."
+court: "Supreme Court of the United States"
+citation: "464 U.S. 417 (1984)"
+parties:
+  plaintiff: "Universal City Studios, Inc."
+  defendant: "Sony Corp. of America"
+summary: "Universal sued Sony claiming that the home video VCR (Betamax) enabled copyright infringement by allowing users to record TV shows. The Supreme Court held that making copies for private, noncommercial use (time-shifting) is fair use and does not constitute infringement."
+keywords:
+  - "copyright"
+  - "fair use"
+  - "home recording"
+  - "Betamax"
+  - "time-shifting"
+decision: "Court ruled that private, noncommercial recording for time-shifting purposes is fair use; Sony not liable for contributory infringement."
+justices:
+  majority: ["White", "Burger (C.J.)", "Blackmun", "Rehnquist", "Stevens", "O'Connor", "Powell", "Warren"]
+  dissent: ["Brennan"]
+legal_provisions:
+  - "17 U.S.C. §107 - Fair use doctrine"
+topics:
+  - "time-shifting"
+  - "noncommercial use"
+  - "secondary liability"
+  - "consumer rights"
+
+
+  Sony’s Betamax VCR allowed consumers to record television shows at home. Universal sued, claiming copyright infringement. The Supreme Court ruled that private, noncommercial recording for personal use, known as time-shifting, constitutes fair use. Sony was not liable for contributory infringement. The case established that technological tools enabling lawful personal use do not automatically create copyright liability.

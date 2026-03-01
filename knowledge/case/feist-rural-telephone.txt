@@ -1,0 +1,48 @@
+title: "Feist Publications, Inc. v. Rural Telephone Service Co."
+court: "Supreme Court of the United States"
+citation: "499 U.S. 340 (1991)"
+parties:
+  plaintiff: "Feist Publications, Inc."
+  defendant: "Rural Telephone Service Co."
+summary: "Feist Publications copied names, towns, and phone numbers from Rural Telephone Service's phone directory to create its own directory. The Supreme Court held that mere copying of facts is not copyrightable; originality is required. Alphabetical arrangement alone is insufficient to qualify for copyright."
+keywords:
+  - "copyright"
+  - "originality"
+  - "facts"
+  - "phone directory"
+  - "copyright infringement"
+decision: "Court held that Rural Telephone Service's phone listings were not copyrightable, and Feist did not infringe."
+justices:
+  majority: ["White", "Rehnquist", "Blackmun", "O'Connor", "Scalia", "Kennedy", "Souter"]
+  dissent: ["Stevens", "Marshall"]
+legal_provisions:
+  - "17 U.S.C. §102 - Copyright protection for original works"
+topics:
+  - "originality requirement"
+  - "facts vs. expression"
+  - "compilation copyright"
+  - "phone directory case"
+
+Feist Publications, Inc. v. Rural Telephone Service Co., 499 U.S. 340 (1991)
+
+Summary:
+Feist Publications compiled telephone directories across Kansas, copying 4,000 entries from Rural Telephone Service’s directory without a license. Rural had included a few fake entries to detect copying, which proved Feist had copied their data. The lower courts ruled for Rural based on the “sweat of the brow” doctrine, which rewarded effort.
+
+The Supreme Court held that facts themselves cannot be copyrighted; copyright protection requires some minimal originality in the selection or arrangement of the facts. Rural’s directory, organized alphabetically as required by law, lacked sufficient creativity and therefore was not copyrightable.
+
+Key Principles:
+
+Copyright protects original expression, not facts.
+
+Compilations of facts can gain copyright if there is some originality in selection or arrangement.
+
+The “sweat of the brow” (effort-based) standard is rejected.
+
+Even minimal creative choices in how information is selected or organized can satisfy the originality requirement.
+
+Works that are organized differently or creatively formatted can obtain copyright without infringing on existing works.
+
+This case established the idea/expression dichotomy: ideas and facts are free for all, expression of ideas may be protected.
+
+Implication:
+Feist clarifies that copyright encourages creativity rather than mere labor. Directories or compilations must show some originality beyond basic or legally required organization to receive protection.

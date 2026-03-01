@@ -1,0 +1,67 @@
+---
+title: "Standard Mutual NDA Template"
+category: "legal_document"
+jurisdiction: "US"
+type: "Mutual Non-Disclosure Agreement"
+version: "1.0"
+date_created: "2026-02-28"
+tags: ["NDA", "confidentiality", "mutual", "US", "legal"]
+summary: "A standard mutual non-disclosure agreement template for US parties to protect confidential information exchanged between them."
+---
+
+# MUTUAL NON-DISCLOSURE AGREEMENT (NDA)
+
+This Mutual Non-Disclosure Agreement (“Agreement”) is entered into as of [Date], by and between:
+
+**Party A:** [Full Legal Name], with principal offices at [Address]  
+**Party B:** [Full Legal Name], with principal offices at [Address]  
+
+**Collectively referred to as the “Parties”.**
+
+## 1. Purpose
+The Parties wish to explore a business opportunity of mutual interest (the “Purpose”) and, in connection with this Purpose, may share certain confidential and proprietary information.
+
+## 2. Definition of Confidential Information
+“Confidential Information” means any information disclosed by a Party to the other Party, either directly or indirectly, in writing, orally, or by inspection of tangible objects, that is designated as confidential or should reasonably be understood to be confidential under the circumstances.
+
+## 3. Obligations of Receiving Party
+The receiving Party shall:
+1. Maintain the confidentiality of the Confidential Information.
+2. Not disclose Confidential Information to any third party without prior written consent of the disclosing Party.
+3. Use Confidential Information solely for the Purpose.
+
+## 4. Exclusions from Confidential Information
+Confidential Information does not include information that:
+1. Is or becomes publicly known through no breach of this Agreement.
+2. Is received from a third party without breach of any obligation of confidentiality.
+3. Is independently developed by the receiving Party without reference to the disclosing Party’s Confidential Information.
+4. Is required to be disclosed by law or governmental authority.
+
+## 5. Term
+This Agreement shall commence on the Effective Date and continue for [two (2)] years, unless earlier terminated by either Party with thirty (30) days’ written notice.
+
+## 6. Return or Destruction
+Upon termination, the receiving Party shall promptly return or destroy all Confidential Information and certify such destruction.
+
+## 7. No License
+Nothing in this Agreement grants any license or other rights to Confidential Information except as expressly set forth herein.
+
+## 8. Governing Law
+This Agreement shall be governed by and construed in accordance with the laws of the State of [State], without regard to its conflict of law principles.
+
+## 9. Miscellaneous
+1. Any amendments must be in writing and signed by both Parties.
+2. This Agreement constitutes the entire understanding between the Parties regarding Confidential Information.
+3. If any provision is found unenforceable, the remainder shall remain in effect.
+
+**IN WITNESS WHEREOF**, the Parties have executed this Mutual Non-Disclosure Agreement as of the date first written above.
+
+**[Party A Name]**  
+By: _________________________  
+Name: _______________________  
+Title: ________________________  
+
+**[Party B Name]**  
+By: _________________________  
+Name: _______________________  
+Title: ________________________  

@@ -1,0 +1,77 @@
+title: "Google LLC v. Oracle America, Inc."
+court: "Supreme Court of the United States"
+citation: "No. 18-956, Argued October 7, 2020—Decided April 5, 2021"
+parties:
+  plaintiff: "Google LLC"
+  defendant: "Oracle America, Inc."
+summary: "Google copied roughly 11,500 lines of Java SE API code to allow Android developers to use familiar commands. The case examines copyrightability and fair use in software APIs."
+keywords:
+  - "copyright"
+  - "fair use"
+  - "software"
+  - "API"
+  - "Java"
+  - "Android"
+  - "transformative use"
+decision: "Reversed and remanded: Google’s copying of the API constitutes fair use as a matter of law."
+justices:
+  majority: ["Breyer", "Roberts (C.J.)", "Sotomayor", "Kagan", "Gorsuch", "Kavanaugh"]
+  dissent: ["Thomas", "Alito"]
+  not_participating: ["Barrett"]
+legal_provisions:
+  - "17 U.S.C. §102(b) - Idea/expression dichotomy"
+  - "17 U.S.C. §107 - Fair use doctrine"
+topics:
+  - "functional software code"
+  - "transformative reuse"
+  - "computer programming interfaces"
+  - "market effect analysis"
+
+  SUPREME COURT OF THE UNITED STATES
+GOOGLE LLC v. ORACLE AMERICA, INC.
+CERTIORARI TO THE UNITED STATES COURT OF APPEALS FOR THE FEDERAL CIRCUIT
+No. 18–956. Argued October 7, 2020—Decided April 5, 2021
+
+Oracle America, Inc., owns a copyright in Java SE, a computer platform that uses the popular Java programming language. In 2005, Google acquired Android and sought to build a new software platform for mobile devices. To allow the millions of programmers familiar with Java to work with Android, Google copied roughly 11,500 lines of code from Java SE. The copied lines are part of an Application Programming Interface (API), which allows programmers to call prewritten computing tasks for use in their own programs.
+
+The lower courts considered whether Java SE’s owner could copyright the copied lines from the API and, if so, whether Google’s copying constituted permissible fair use. The Federal Circuit held the copied lines were copyrightable. After a jury found for Google on fair use, the Federal Circuit reversed, concluding Google’s copying was not fair use as a matter of law. The Supreme Court agreed to review both copyrightability and fair use.
+
+Held: Google’s copying of the Java SE API, limited to the lines needed to allow programmers to apply their skills in a new, transformative program, was fair use as a matter of law.
+
+Copyright and Patent Purpose
+Copyright and patents exist to “promote the Progress of Science and useful Arts, by securing for limited Times to Authors and Inventors the exclusive Right to their respective Writings and Discoveries” (Art. I, §8, cl. 8). Copyright encourages the creation of works by granting authors exclusivity, but Congress and courts limit copyright’s scope to prevent harm to the public interest.
+
+Two limits are relevant here:
+
+Copyright does not extend to any “idea, procedure, process, system, method of operation, concept, principle, or discovery” (17 U.S.C. §102(b)).
+
+Copyright holders may not prevent others from making “fair use” of a copyrighted work (§107).
+
+The Court assumed, for argument’s sake, that the copied lines are copyrightable and focused on fair use.
+
+Fair Use in Technology Context
+Fair use is flexible and adapts to technological changes. Computer programs differ from other works because they serve functional purposes, making fair use important as a context-based check to prevent excessive copyright control.
+
+Mixed Question of Law and Fact
+Fair use involves both facts and law. Courts should defer to jury findings of underlying facts, but whether those facts constitute fair use is a legal question for judges to decide de novo. This does not violate the Seventh Amendment.
+
+Analysis of Fair Use Factors
+
+(a) Nature of the Work
+The copied lines are part of a user interface providing programmers access to prewritten code. They are inherently bound to uncopyrightable ideas and independently written Google code. The value is in the programmers’ investment in learning the API, so fair use application here does not undermine general copyright protection.
+
+(b) Purpose and Character of Use
+Fair use turns on whether the use is “transformative,” i.e., adds something new with a different purpose or character. Google’s limited copying enabled programmers to work in a different computing environment without discarding a familiar language. Google created the Android platform for smartphones, which is transformative and promotes creative progress.
+
+(c) Amount and Substantiality
+Google copied approximately 11,500 lines of declaring code (0.4% of the entire API, which has 2.86 million lines). The lines were copied to enable programmers to apply their skills in a new system, not for creativity or beauty. When copying serves a valid transformative purpose, this factor favors fair use.
+
+(d) Effect on Market
+Google’s platform is not a market substitute for Java SE. Oracle could benefit from wider adoption of its interface in a different market. Enforcing copyright in this case could harm public creativity. This factor favors fair use.
+
+Conclusion
+Computer programs are primarily functional, complicating traditional copyright application. Considering all factors, Google’s copying of the API to reimplement a user interface, taking only what was needed to allow users to apply their skills to a new, transformative program, constitutes fair use as a matter of law.
+
+Decision: The Federal Circuit’s judgment was reversed and remanded.
+
+Opinion: Justice Breyer delivered the opinion of the Court, joined by Chief Justice Roberts and Justices Sotomayor, Kagan, Gorsuch, and Kavanaugh. Justice Thomas filed a dissent, joined by Justice Alito. Justice Barrett did not participate.

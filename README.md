@@ -1,36 +1,153 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI-Powered Contract & Chat RAG Assistant - Software IP Focused
 
-## Getting Started
+**KR8V**  
+Privacy-focused | Local-first capable | Legal Tech Documentation
 
-First, run the development server:
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+<p align="center">
+  <img src="public/overview.png" alt="AI-Powered Contract & Chat RAG Assistant Overview" width="800"/>
+  <br/>
+  <em>Overview of the interface: Contract Heatmap + Chat RAG in action</em>
+</p>
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Overview
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+This is a **Retrieval-Augmented Generation (RAG)** AI assistant designed to help professionals quickly understand, analyze, and interact with complex documents — especially contracts, medical summaries, technical manuals, and internal knowledge bases.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Key capabilities:
 
-## Learn More
+- **Contract Heatmaps** — visual risk highlighting of clauses (low / medium / high severity)
+- **Chat-based document Q&A** — ask questions about uploaded PDFs, texts, policies, etc.
+- **PDF & complex document extraction** — including OCR fallback when needed
+- **Plain-language simplification** — convert legal/medical/technical jargon into understandable text
 
-To learn more about Next.js, take a look at the following resources:
+Built with a focus on **privacy**, **speed**, and **domain usefulness** (legal, compliance, healthcare, tech).
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Domain & Goal
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+**Primary domains**
 
-## Deploy on Vercel
+- Legal & contract review
+- Medical discharge summaries & reports
+- Technical documentation / API specs / knowledge bases
+- Compliance, policies, SOPs, reports
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Main goals**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- Drastically reduce time needed to spot risks or extract key insights
+- Offer an intuitive chat + visual interface for document interaction
+- Enable developers and professionals to build powerful document-aware AI quickly
+
+## ✨ Core Features
+
+1. **Contract Heatmap**
+   - Automatically segments contract into clauses
+   - Assigns risk severity (Low / Medium / High)
+   - Interactive visual highlighting (payment terms, liability, indemnity, termination, etc.)
+
+2. **Chat RAG Agent**
+   - Upload one or multiple documents (PDF, TXT, …)
+   - Ask natural-language questions
+   - Gets accurate, context-grounded answers
+
+3. **PDF / Text Extraction**
+   - Handles multi-page PDFs, tables, scanned documents
+   - Optional OCR pipeline for image-based PDFs
+
+4. **Simplification & Summarization**
+   - Converts dense legal/medical/technical language → plain English
+   - Optional glossary injection for domain-specific terms
+
+## 🛠️ How It Works – High-Level Flows
+
+### 1. Contract Heatmap Flow
+
+- User uploads contract PDF
+  ↓
+- PDF → Text extraction → Cleaning
+  ↓
+- Semantic chunking & embeddings → Vector DB
+  ↓
+- Clause detection + Risk scoring (rules or AI)
+  ↓
+- Interactive heatmap visualization (severity-colored segments)
+
+### 2. Chat RAG Agent Flow
+
+- User uploads document(s) or asks question
+  ↓
+- Text extraction → Chunking (500–1000 tokens)
+  ↓
+- Embedding → Store / Search in vector database
+  ↓
+- Query embedding → Retrieve top-k relevant chunks
+  ↓
+- LLM (Ollama / OpenAI) generates grounded answer
+  ↓
+- Optional: simplification / glossary step
+  ↓
+- Response shown in chat
+
+## 📂 Important Files & Responsibilities
+
+**Contract Heatmap related**
+
+| File                                 | Responsibility                             |
+| ------------------------------------ | ------------------------------------------ |
+| `app/api/extract-pdf/route.ts`       | PDF → text (incl. image OCR fallback)      |
+| `app/components/ContractHeatmap.tsx` | Interactive risk visualization component   |
+| `lib/embeddings.ts`                  | Text → vector embeddings                   |
+| `lib/riskScorer.ts`                  | Rule-based or AI-based clause risk scoring |
+
+**Chat RAG related**
+
+| File                    | Responsibility                                 |
+| ----------------------- | ---------------------------------------------- |
+| `app/api/chat/route.ts` | Main chat endpoint + RAG pipeline              |
+| `lib/embeddings.ts`     | Chunk & query embedding logic                  |
+| `lib/vectorDbClient.ts` | Supabase / Pinecone vector storage & retrieval |
+| `lib/simplifier.ts`     | Optional response simplification               |
+
+**.env.local**
+
+SUPABASE_URL=
+SUPABASE_ANON_KEY=
+SUPABASE_KEY=
+
+## 🛠 Tech Stack
+
+- **Frontend** — Next.js App Router, React, Framer Motion, Chakra UI / Shadcn UI
+- **Backend** — Next.js API Routes
+- **Database / Vector Store** — Supabase pgvector (or Pinecone)
+- **AI** — Ollama (local) / OpenAI embeddings & chat models
+- **PDF handling** — pdf-parse, pdftoimg-js (or similar)
+- **Language** — TypeScript
+
+## 🚀 Project Roadmap
+
+| Milestone | Description                                            |
+| --------- | ------------------------------------------------------ |
+| **MVP**   | Basic chat RAG + contract heatmap visualization        |
+| **v1.1**  | Automatic glossary + simplification pipeline           |
+| **v1.2**  | Multi-document chat & improved retrieval               |
+| **v2.0**  | Real-time collaboration, multi-language support        |
+| **v3.0**  | Domain-specific fine-tuned models (legal/medical/tech) |
+
+## 🌟 Future Ideas
+
+- Real-time multi-user annotation & discussion
+- Domain-adapted embeddings / fine-tuned LLMs
+- Multi-LLM risk scoring ensemble
+- Fuzzy + semantic + full-text hybrid search
+- External API enrichment (legal precedents, guidelines…)
+- User dashboard (documents, queries, risk summaries)
+
+## 📄 License
+
+MIT License — free for personal, internal, and commercial use.
+
+## 🔗 Links
+
+- 🌐 https://kr8v.agency
+- 💻 Built by KR8V

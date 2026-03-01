@@ -1,0 +1,67 @@
+---
+title: "Basic SaaS Agreement Template"
+category: "legal_document"
+jurisdiction: "US"
+type: "Software as a Service Agreement"
+version: "1.0"
+date_created: "2026-02-28"
+tags: ["SaaS", "agreement", "IP", "license", "liability", "termination", "US", "legal"]
+summary: "A standard SaaS agreement template covering IP ownership, license grant, liability limitation, and termination."
+---
+
+# BASIC SOFTWARE AS A SERVICE (SaaS) AGREEMENT
+
+This Software as a Service Agreement (“Agreement”) is entered into as of [Date] (the “Effective Date”), by and between:
+
+**Provider:** [Full Legal Name], with principal offices at [Address]  
+**Customer:** [Full Legal Name], with principal offices at [Address]  
+
+**Collectively referred to as the “Parties”.**
+
+## 1. Services
+Provider shall make available its software service [Software Name] (the “Service”) to Customer according to the terms of this Agreement.
+
+## 2. Intellectual Property Ownership
+1. All right, title, and interest in and to the Service, including all software, code, content, trademarks, and other intellectual property, shall remain solely with Provider.  
+2. Customer shall not reverse engineer, copy, modify, or create derivative works from the Service except as expressly permitted in writing.
+
+## 3. License Grant
+1. Provider grants Customer a non-exclusive, non-transferable, limited license to access and use the Service during the Term, solely for Customer’s internal business purposes.  
+2. No other rights are granted except as expressly set forth herein.
+
+## 4. Customer Obligations
+1. Customer shall use the Service in compliance with all applicable laws.  
+2. Customer shall maintain the confidentiality of login credentials and access controls.  
+
+## 5. Fees and Payment
+1. Customer shall pay fees in accordance with the applicable pricing plan.  
+2. Late payments may incur interest at [X]% per month.
+
+## 6. Liability Limitation
+1. Provider’s total liability under this Agreement shall not exceed the fees paid by Customer in the twelve (12) months preceding the claim.  
+2. Provider shall not be liable for indirect, incidental, consequential, or punitive damages.  
+
+## 7. Term and Termination
+1. This Agreement shall commence on the Effective Date and continue for [one (1)] year unless earlier terminated.  
+2. Either Party may terminate for material breach if the breach remains uncured for thirty (30) days after written notice.  
+3. Upon termination, Customer shall cease use of the Service and, if requested, delete or return any copies of Service-related materials.
+
+## 8. Governing Law
+This Agreement shall be governed by and construed in accordance with the laws of the State of [State], without regard to conflicts of law.
+
+## 9. Miscellaneous
+1. Entire Agreement: This Agreement constitutes the entire understanding between the Parties.  
+2. Amendments: Any amendments must be in writing and signed by both Parties.  
+3. Severability: If any provision is found unenforceable, the remainder shall remain in effect.
+
+**IN WITNESS WHEREOF**, the Parties have executed this Agreement as of the Effective Date.
+
+**[Provider Name]**  
+By: _________________________  
+Name: _______________________  
+Title: ________________________  
+
+**[Customer Name]**  
+By: _________________________  
+Name: _______________________  
+Title: ________________________  
